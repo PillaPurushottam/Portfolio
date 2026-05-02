@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Open+Sans:wght@300;400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #7B5CF5;
+  --color-accent2: #9B7BFF;
+  --color-bg: #0a0a0c;
+  --color-bg2: #111116;
+  --color-bg3: #18181f;
+  --color-text: #e8e8ec;
+  --color-muted: #888898;
+  
+  --font-montserrat: "Montserrat", sans-serif;
+  --font-opensans: "Open Sans", sans-serif;
+
+  @keyframes scroll-right {
+    0% { transform: translateX(-50%); }
+    100% { transform: translateX(0); }
+  }
+  @keyframes scroll-left {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+
+  --animate-scroll-right: scroll-right 30s linear infinite;
+  --animate-scroll-left: scroll-left 30s linear infinite;
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-text font-opensans scroll-smooth overflow-x-hidden;
+  }
+}
+
+@layer components {
+  .ticker-track {
+    will-change: transform;
+  }
+  .silver-heading {
+    @apply font-montserrat;
+    background: linear-gradient(135deg,
+        #9090a0 0%, #d8d8e8 20%, #ffffff 42%,
+        #c8c8d8 56%, #f0f0f8 72%, #a8a8bc 88%, #dcdcec 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .nav-btn {
+    @apply flex items-center gap-2.5 px-6 py-2.5 rounded-full border-[1.5px] border-accent/20 bg-accent/10 text-text font-medium transition-all duration-200;
+  }
+
+  .nav-btn:hover {
+    @apply bg-accent/20 border-accent text-white;
+  }
+
+  .nav-btn .icon {
+    @apply w-7 h-7 rounded-full bg-accent flex items-center justify-center text-[13px] text-white shrink-0;
+  }
+
+  .nav-btn.cta {
+    @apply bg-accent border-accent text-white;
+  }
+
+  .nav-btn.cta:hover {
+    @apply bg-accent2;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0c;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #18181f;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #7B5CF5;
+}
