@@ -12,7 +12,7 @@ const Navbar = ({ onOpenModal }) => {
       <div className="flex gap-2 sm:gap-4">
         <a href="#services" className="nav-btn">
           <span className="icon">🛒</span>
-          <span className="hidden sm:inline">My catalog</span>
+          <span className="hidden sm:inline">My catalogs</span>
         </a>
         <button className="nav-btn cta" onClick={onOpenModal}>
           <span className="icon">✓</span>

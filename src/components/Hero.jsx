@@ -14,7 +14,7 @@ const Hero = () => {
         <div className="relative flex justify-center items-end pb-16">
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-[30%] w-[350px] md:w-[450px] h-[350px] md:h-[450px] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(80,30,180,0.85)_0%,rgba(100,50,200,0.55)_30%,rgba(90,40,190,0.25)_55%,transparent_72%)] blur-[52px] z-[1] pointer-events-none"></div>
           
-          <img src="/avatar.png" alt="Purushottam" className="relative z-[2] w-[280px] md:w-[390px] h-auto block" />
+          <img src="/avatar.png" alt="Purushottam" loading="eager" decoding="async" className="relative z-[2] w-[280px] md:w-[390px] h-auto block" />
 
           <div className="absolute bottom-0 left-1/2 -translate-x-1/2 text-center whitespace-nowrap z-[3]">
             <span className="font-montserrat text-[10px] md:text-[12px] tracking-[7px] text-accent2 uppercase block mb-1">Creative Professional</span>

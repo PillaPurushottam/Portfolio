@@ -28,4 +28,4 @@ const Ticker = () => {
   );
 };
 
-export default Ticker;
+export default React.memo(Ticker);

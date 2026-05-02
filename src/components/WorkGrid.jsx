@@ -40,6 +40,8 @@ const WorkGrid = () => {
               <img 
                 src={work.thumb} 
                 alt={work.title} 
+                loading="lazy"
+                decoding="async"
                 className="absolute inset-0 w-full h-full object-cover brightness-[0.7] transition-all duration-500 group-hover:scale-105 group-hover:brightness-[0.55]"
               />
               <div className="absolute inset-0 flex items-center justify-center z-[2]">

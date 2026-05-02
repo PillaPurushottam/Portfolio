@@ -23,4 +23,4 @@ const Tagline = () => {
   );
 };
 
-export default Tagline;
+export default React.memo(Tagline);
