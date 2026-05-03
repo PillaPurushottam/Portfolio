@@ -38,12 +38,24 @@
   }
   .silver-heading {
     @apply font-montserrat;
-    background: linear-gradient(135deg,
-        #9090a0 0%, #d8d8e8 20%, #ffffff 42%,
-        #c8c8d8 56%, #f0f0f8 72%, #a8a8bc 88%, #dcdcec 100%);
+    background: linear-gradient(180deg, #FFFFFF 0%, #E2E2E2 40%, #BDBDBD 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
+  }
+
+  .hero-name-main {
+    background: linear-gradient(180deg, 
+      #FFFFFF 0%, 
+      #E5E5E5 30%, 
+      #999999 70%, 
+      #777777 100%
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    filter: drop-shadow(0 0 40px rgba(123,92,245,0.15));
+    text-transform: uppercase;
   }
 
   .nav-btn {
