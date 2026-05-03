@@ -9,17 +9,28 @@
   --color-bg3: #18181f;
   --color-text: #e8e8ec;
   --color-muted: #888898;
-  
+
   --font-montserrat: "Montserrat", sans-serif;
   --font-opensans: "Open Sans", sans-serif;
 
   @keyframes scroll-right {
-    0% { transform: translateX(-50%); }
-    100% { transform: translateX(0); }
+    0% {
+      transform: translateX(-50%);
+    }
+
+    100% {
+      transform: translateX(0);
+    }
   }
+
   @keyframes scroll-left {
-    0% { transform: translateX(0); }
-    100% { transform: translateX(-50%); }
+    0% {
+      transform: translateX(0);
+    }
+
+    100% {
+      transform: translateX(-50%);
+    }
   }
 
   --animate-scroll-right: scroll-right 30s linear infinite;
@@ -36,6 +47,7 @@
   .ticker-track {
     will-change: transform;
   }
+
   .silver-heading {
     @apply font-montserrat;
     background: linear-gradient(180deg, #FFFFFF 0%, #E2E2E2 40%, #BDBDBD 100%);
@@ -45,16 +57,15 @@
   }
 
   .hero-name-main {
-    background: linear-gradient(180deg, 
-      #FFFFFF 0%, 
-      #E5E5E5 30%, 
-      #999999 70%, 
-      #777777 100%
-    );
+    background: linear-gradient(180deg,
+        #FFFFFF 0%,
+        #E5E5E5 30%,
+        #999999 70%,
+        #777777 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
-    filter: drop-shadow(0 0 40px rgba(123,92,245,0.15));
+    filter: drop-shadow(0 0 40px rgba(123, 92, 245, 0.15));
     text-transform: uppercase;
   }
 
